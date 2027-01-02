@@ -2,13 +2,15 @@
 
 Train a small language model on your Mac. Test it against examples you choose, correct mistakes and keep the version that works best. The included starter runs offline without an account.
 
-## [Download Martingale 0.11.8 for Mac ↓](https://github.com/jdishihara/martingale-mac/releases/download/v0.11.8/Martingale-0.11.8-arm64.dmg)
+## [Download Martingale 0.11.9 for Mac ↓](https://github.com/jdishihara/martingale-mac/releases/download/v0.11.9/Martingale-0.11.9-arm64.dmg)
 
 **Free desktop beta** · Apple silicon (M series) · macOS 14 or later · 746 MB
 
-[Release notes](https://github.com/jdishihara/martingale-mac/releases/tag/v0.11.8) · [SHA-256 checksum](https://github.com/jdishihara/martingale-mac/releases/download/v0.11.8/SHA256SUMS.txt)
+[Release notes](https://github.com/jdishihara/martingale-mac/releases/tag/v0.11.9) · [SHA-256 checksum](https://github.com/jdishihara/martingale-mac/releases/download/v0.11.9/SHA256SUMS.txt)
 
-Version 0.11.8 can save a trained version as a standalone model. You can still export the adapter separately.
+The local workspace follows the online dashboard and adds four shortcuts under **On this Mac**. Search **Models**, test a message in **Playground**, or choose one of seven editable datasets in **Templates**. Check memory, disk space and installed training weights in **Hardware**. Choose **Offline settings** to change the appearance or manage connectivity.
+
+**Overview** shows saved results. **Evaluations** lets you inspect cases and **Compare models** checks whether two sets of answers can be compared. **Training runs** lists local training activity. **Usage** shows the local service’s resource use and recent operations.
 
 ## Install
 
@@ -26,7 +28,7 @@ If an answer is wrong, choose **Wrong: correct it**, save your correction and se
 
 ## Export a trained version
 
-Open **Versions**, choose a format beside the trained version, then select **Export**. Keep the app open until it shows the saved folder.
+In **Downloads**, select a model and version to see available export formats. You can also open **Versions**, choose a format beside the trained version, then select **Export**. Keep the app open until it shows the saved folder.
 
 - **Safetensors** merges the trained weights into the base. Use the included runner with MLX on Apple silicon.
 - **GGUF** saves a single model file for compatible local apps. It supports the included starter and compatible SmolLM2 and dense Qwen3 models.
@@ -42,10 +44,10 @@ The desktop beta starts in Air-gapped mode. The online dashboard is optional and
 In Terminal, run the following command if the file is in Downloads.
 
 ```sh
-shasum -a 256 ~/Downloads/Martingale-0.11.8-arm64.dmg
+shasum -a 256 ~/Downloads/Martingale-0.11.9-arm64.dmg
 ```
 
-The SHA-256 should match `69325ef9f0ef869cf2246c0fd6054ac9f31dd1feea1b249a60a77d27783eaadd`. If it differs, do not open the file.
+The SHA-256 should match `db5d007772123fb2b0edde970310c521356561865d904eaf93c9052d8a8b85ce`. If it differs, do not open the file.
 
 ## Support
 
